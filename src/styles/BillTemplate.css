@@ -1,0 +1,44 @@
+.bill-template {
+  border: 1px solid #000;
+  padding: 15px;
+  width: 90%;
+  font-family: Arial, sans-serif;
+}
+
+.header {
+  text-align: center;
+  background-color: rgb(67, 162, 162);
+}
+
+.header img {
+  width: 80px;
+}
+
+.bill-info, .customer-info {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th, td {
+  border: 1px solid #000;
+  text-align: center;
+  padding: 5px;
+}
+
+.total-section {
+  text-align: right;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.footer {
+  text-align: right;
+  margin-top: 20px;
+  font-style: italic;
+}

@@ -1,0 +1,65 @@
+/* Main Container Flex */
+.form-preview-wrapper {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+  }
+  
+  /* Left Side Form */
+  .billing-form {
+    width: 50%;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background-color: #f9f9f9;
+  }
+  
+  /* Right Side Bill Preview */
+  .bill-preview {
+    width: 50%;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    background-color: #fff;
+  }
+  
+  .customer-section input, .items-section input, .charges-section input {
+    margin: 8px 0;
+    padding: 8px;
+    width: 95%;
+  }
+  
+  .item-row {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  .item-row input {
+    width: 25%;
+  }
+  
+  button {
+    padding: 8px 12px;
+    cursor: pointer;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+  }
+  
+  table, th, td {
+    border: 1px solid #ccc;
+  }
+  
+  th, td {
+    padding: 8px;
+    text-align: left;
+  }
+  
+  .totals p, .totals h4 {
+    margin: 5px 0;
+  }
+  
